@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6.0 (2026-12-21)
+
+- Add full Hipcall OpenAPI v3 endpoint coverage (215 endpoints across Account, Activities, ContactCentre, Feedback, Inbox, KnowledgeBase, PhoneSystem, Sales, Task, and Webhooks).
+- Add ExUnit test suite covering all newly added endpoints.
+- Update README with Documentation & MCP links, standardized All Hipcall Libraries, and remove deprecated `/en-gb/` URLs.
+
 ## v0.5.1 (2024-07-01)
 
 - Add automatically publish packages on Hex.pm.

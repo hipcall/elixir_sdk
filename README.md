@@ -7,7 +7,7 @@ Official Hipcall API Wrapper written in Elixir.
 ```elixir
 def deps do
   [
-    {:hipcall_sdk, "~> 0.5.1"}
+    {:hipcall_sdk, "~> 0.6.0"}
   ]
 end
 ```
