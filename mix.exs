@@ -41,7 +41,7 @@ defmodule HipcallSdk.MixProject do
       maintainers: ["Onur Ozgur OZKAN"],
       licenses: ["MIT"],
       links: %{
-        "Website" => "https://www.hipcall.com/en-gb/",
+        "Website" => "https://www.hipcall.com",
         "GitHub" => @source_url
       }
     ]
